@@ -1,0 +1,9 @@
+{
+    "apps": [
+        {
+            "name": "snbla",
+            "script": "npm",
+            "args" : "run start-staging"
+        }
+    ]
+}
